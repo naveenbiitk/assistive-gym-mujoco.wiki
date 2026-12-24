@@ -9,3 +9,4 @@ Where this work could be listed, entered or presented:
 - [Benchmarks and Grants](Benchmarks-and-Grants)
 - [Competitions](Competitions)
 - [Workshops](Workshops)
+- [Duet's full drafts, with what to pursue first](Duet-Drafts)
