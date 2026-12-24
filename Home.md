@@ -10,3 +10,7 @@ Where this work could be listed, entered or presented:
 - [Competitions](Competitions)
 - [Workshops](Workshops)
 - [Duet's full drafts, with what to pursue first](Duet-Drafts)
+
+## Research
+
+- [Care tasks and future research](Care-Tasks-and-Future-Research)
